@@ -1,0 +1,4 @@
+,auc,sensibilidad,especificidad,precision,accuracy,tp,fp,fn,tn
+CNN final (umbral por sensibilidad),0.966623,0.979487,0.811966,0.896714,0.916667,382,44,8,190
+"CNN final (umbral 0,5)",0.966623,0.997436,0.589744,0.802062,0.844551,389,96,1,138
+"Regresión logística (umbral 0,5)",0.775181,0.802564,0.58547,0.763415,0.721154,313,97,77,137
