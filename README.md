@@ -14,7 +14,7 @@ Situación. En un servicio de pediatría con muchas radiografías de tórax para
 
 Tarea. Clasificación binaria de una radiografía de tórax: `PNEUMONIA` vs. `NORMAL`.
 
-Quién la usaría y qué decisión habilita: Meidcos de guardia o radiólogos. El modelo calcula una probabilidad de neumonía y, con el umbral de 0,985, la convierte en una alerta binaria ("posible neumonía" / "sin alerta") que sirve para priorizar la lectura. No es un diagnóstico.
+Quién la usaría y qué decisión habilita: Medicos de guardia o radiólogos. El modelo calcula una probabilidad de neumonía y, con el umbral de 0,985, la convierte en una alerta binaria ("posible neumonía" / "sin alerta") que sirve para priorizar la lectura. No es un diagnóstico.
 
 Datos reales y procedencia.
 - Colección original: *Labeled Optical Coherence Tomography (OCT) and Chest X-Ray Images for Classification* (Kermany, Zhang y Goldbaum, 2018), radiografías de tórax pediátricas (1 a 5 años) de un hospital de Guangzhou, etiquetadas por especialistas. Mendeley Data, V2. doi:10.17632/rscbjbr9sj.2
