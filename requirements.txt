@@ -1,0 +1,9 @@
+# Google Colab ya incluye torch, torchvision, scikit-learn, pandas, matplotlib, scipy y pillow.
+datasets
+torch
+torchvision
+scikit-learn
+scipy
+pandas
+matplotlib
+pillow
